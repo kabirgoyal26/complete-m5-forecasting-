@@ -1,0 +1,15 @@
+item,value
+series (item x store),30490
+days of sales,1941
+calendar days,1969
+zero-sales share,68.0%
+items,3049
+stores,10
+departments,7
+categories,3
+final test window,d_1914 - d_1941
+walk-forward origins,"[1829, 1857, 1885, 1913]"
+mode,full
+CPU cores,2
+GPU,False
+RAM (GB),13.6

@@ -1,0 +1,11 @@
+point
+"Data: 30,490 item-store series x 1941 days (mode = full); final test = last 28 days; 4 walk-forward origins."
+"Hardware: 2 CPU cores, 13.6 GB RAM, GPU = False. Total notebook run time so far: 147.3 min."
+Best model on ALL series (final test): lightgbm with WRMSSE 0.629 / RMSE 2.174 / WAPE 73.4% - 16.4% lower WRMSSE than the weekday-average baseline (0.752).
+Top-200 revenue panel: best = arima (WAPE 29.7%); ARIMA WAPE 29.7% vs Prophet 35.4% vs LightGBM 31.1%.
+Funnel selection: WRMSSE 0.631 vs best single model 0.629 (selection used validation folds only).
+"Deep learning: LSTM WRMSSE 1.324, DNN 1.317 vs LightGBM 0.629."
+Prediction intervals (nominal 90%): quantile regression coverage 94.7% (width 4.06) vs point+residual 90.2% (width 3.36).
+Hierarchy: best method = Bottom-up (LightGBM) (WRMSSE 0.629); independent higher-level forecasts are not coherent.
+Stationarity: 27.8% of series stationary in levels; 72.2% need differencing (d=1).
+"Sections: A1_decomposition=OK, A2_stationarity_total=OK, A2_stationarity_all=OK, A3_arima_prophet=OK, A4_features=OK, A5_ml_models=OK, A5_report=OK, A6_walk_forward=OK, A7_funnel=OK, A8_deep_learning=OK, A9_quantile=OK, A10_hierarchical=OK"

@@ -1,0 +1,13 @@
+section,status,seconds
+A1_decomposition,OK,14.3
+A2_stationarity_total,OK,1.0
+A2_stationarity_all,OK,93.8
+A3_arima_prophet,OK,758.5
+A4_features,OK,44.3
+A5_ml_models,OK,2627.0
+A5_report,OK,5.0
+A6_walk_forward,OK,2.1
+A7_funnel,OK,0.9
+A8_deep_learning,OK,1822.1
+A9_quantile,OK,619.1
+A10_hierarchical,OK,40.0

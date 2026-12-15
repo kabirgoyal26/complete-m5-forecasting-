@@ -1,0 +1,11 @@
+feature group,description,n features
+lag_*,"sales 28–364 days ago (≥ horizon, no recursion)",6
+rmean_*/rstd_*/zero_share_28,"rolling mean/std/zero-share of sales, shifted by 28 days",7
+dow_mean4,mean of same weekday over last 4 weeks (shifted 28),1
+sell_price/price_rel/price_chg_7,"price level, relative to item mean, 7-day change",3
+price_lead_7,LEAD: next-week price (known in advance),1
+age_days,days since first price (launch age),1
+dow/dom/month/week/is_weekend,calendar,5
+event_today/event_type/days_to_event/days_since_event,events (days_to_event is a known-in-advance lead),4
+snap/snap_lead_1,"SNAP food-stamp day, today and tomorrow (state-specific)",2
+dept/cat/store/state,static ids (categorical),4
